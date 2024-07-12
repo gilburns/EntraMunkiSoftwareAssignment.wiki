@@ -1,5 +1,5 @@
 ### Introduction
-* [Getting Started](Getting Started)
+* [Getting Started](Home)
 * [[Overview]]
 * [[Demonstration Setup]]
 * [[Release Notes]]
