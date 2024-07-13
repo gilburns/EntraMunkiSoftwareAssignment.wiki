@@ -1,13 +1,6 @@
 
 ### New Dynamic Entra ID Group:  
     
-Microsoft documentation on Dynamic Groups:  
-[Create or update a dynamic group in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule)  
-[Dynamic membership rules for groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership)  
-[Validate a dynamic group membership rule in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-validation)  
-[Create simpler, more efficient rules for dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-more-efficient)  
-[Change static group membership to dynamic in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-change-type)  
-    
 
 Navigate to the *Groups* section in the Entra or Intune portal. Click the *New Group* button to start process of creating the new dynamic group(s).  
     
@@ -47,5 +40,11 @@ Once satisfied with the rule, click the *Save* button to return to the previous 
     
 As with all things Entra ID, it might take a minute or two to process the new dynamic group and populate the membership based on your rules.  
     
-### New Preferences Configuration Profile:  
+Microsoft documentation on Dynamic Groups:  
+[Create or update a dynamic group in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule)  
+[Dynamic membership rules for groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership)  
+[Validate a dynamic group membership rule in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-validation)  
+[Create simpler, more efficient rules for dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-more-efficient)  
+[Change static group membership to dynamic in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-change-type)  
+    
 
