@@ -12,11 +12,11 @@ Navigate to the *Groups* section in the Entra or Intune portal. Click the *New G
 <img src= "Images/New%20Departemnt%20Group.png" alt="New Departemnt Group" width="70%">  
     
 
-For the query, enter values that will match what you are looking for:  
+For the query, enter values that will match what you are looking for. Here are a few example that would work for the Munki-Conditions:    
 
-Dynamic Query based on the Department of users:  
+**Dynamic Query based on the Department of users:**  
 ```(user.department -eq "Marketing") and (user.accountEnabled - eq True)```  
-	(Substitute the department name you want to match)  
+(Substitute the department name you want to match)  
   
   
 I like to include the account status in dynamic queries. That way, when people leave the organization and their account gets disabled, they will automatically fall out of the scope.  
