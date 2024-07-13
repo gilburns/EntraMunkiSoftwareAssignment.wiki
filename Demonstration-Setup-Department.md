@@ -4,4 +4,4 @@
 
 
 
-![New Departemnt Group](Images/New Departemnt Group.png)
+![New Departemnt Group](Images/New%20Departemnt%20Group.png)
