@@ -20,4 +20,7 @@ If you have your query, you can click the *Edit* button on the top right of the 
   
 <img src= "Images/New%20Departemnt%20Group%20Query.png" alt="New Departemnt Group" width="70%">    
 
-As with all things Entra ID, it might take a minute or teo to process the new dynamic group and populate the membership based on your rules.  
+As with all things Entra ID, it might take a minute or two to process the new dynamic group and populate the membership based on your rules.  
+    
+### New Preferences Configuration Profile:  
+
