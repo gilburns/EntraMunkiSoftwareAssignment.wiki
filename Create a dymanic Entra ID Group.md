@@ -1,7 +1,13 @@
 
-To utilize the departments munki-condition, you will want to create Entra ID groups (If they don't already exist) for every department that you would like to target a software title to in Munki.
-
 ### New Dynamic Entra ID Group:  
+    
+Microsoft documentation on Dynamic Groups:  
+[Create or update a dynamic group in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule)  
+[Dynamic membership rules for groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership)  
+[Validate a dynamic group membership rule in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-validation)  
+[Create simpler, more efficient rules for dynamic groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-more-efficient)  
+[Change static group membership to dynamic in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-change-type)  
+    
 
 Navigate to the *Groups* section in the Entra or Intune portal. Click the *New Group* button to start process of creating the new dynamic group(s).  
     
@@ -16,6 +22,18 @@ For the query, enter values that will match what you are looking for. Here are a
 
 **Dynamic Query based on the Department of users:**  
 ```(user.department -eq "Marketing") and (user.accountEnabled - eq True)```  
+(Substitute the department name you want to match)  
+  
+**Dynamic Query based on the Country of users:**  
+```(user.country -eq "USA") and (user.accountEnabled -eq True)```  
+(Substitute the department name you want to match)  
+  
+**Dynamic Query based on the Office of users:**  
+```(user.physicalDeliveryOfficeName -eq "Headquarters") and (user.accountEnabled -eq True)```  
+(Substitute the department name you want to match)  
+  
+**Dynamic Query based on the Title of users:**  
+```(user.title -eq "Designer") and (user.accountEnabled - eq True)```  
 (Substitute the department name you want to match)  
   
   
