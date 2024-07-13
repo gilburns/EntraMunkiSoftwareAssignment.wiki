@@ -3,6 +3,8 @@ To utilize the departments munki-condition, you will want to create Entra ID gro
 
 ### New Dynamic Entra ID Group:  
 
+Navigate to the *Groups* section in the Entra or Intune portal. Click the *New Group* button to start process of creating the new dynamic group(s).  
+    
 1. Enter a *Group Name*
 2. Enter a *Group Description* (Optional)
 3. Change the Membership type to *Dynamic User*
