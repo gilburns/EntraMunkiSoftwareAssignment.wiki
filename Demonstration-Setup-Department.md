@@ -4,5 +4,5 @@ To utilize the departments munki-condition, you will want to create Entra ID gro
 ### New Dynamic Group:  
 ![New Departemnt Group](Images/New%20Departemnt%20Group.png | width=300)  
     
-<img src= "Images/New%20Departemnt%20Group.png" alt="New Departemnt Group" style="border: 10px solid black;" width="300">
+<img src= "Images/New%20Departemnt%20Group.png" alt="New Departemnt Group" style="border: 10px solid black;" width="70%">
 
