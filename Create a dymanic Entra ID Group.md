@@ -1,11 +1,11 @@
 
 ### Create New Dynamic Entra ID Group(s):      
 Navigate to the *Groups* section in the Entra or Intune portal. Click the *New Group* button to start process of creating the new dynamic group(s).  
-1. Leave the *Group type* as Security
-2. Enter a *Group Name*
-3. Enter a *Group Description* (Optional)
-4. Change the Membership type to *Dynamic User*
-5. Click the *Add dynamic query* link to add the criteria  
+- Leave the *Group type* as Security
+1. Enter a *Group Name*
+2. Enter a *Group Description* (Optional)
+3. Change the Membership type to *Dynamic User*
+4. Click the *Add dynamic query* link to add the criteria  
 <img src= "Images/New%20Departemnt%20Group.png" alt="New Departemnt Group" width="70%">  
     
 
