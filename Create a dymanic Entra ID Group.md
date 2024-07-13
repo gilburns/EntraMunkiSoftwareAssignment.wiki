@@ -16,18 +16,19 @@ For the query, enter values that will match what you are looking for. Here are a
   
 **Dynamic Query based on the Country of users:**  
 ```(user.country -eq "USA") and (user.accountEnabled -eq True)```  
-(Substitute the department name you want to match)  
+(Substitute the country you want to match)  
   
 **Dynamic Query based on the Office of users:**  
 ```(user.physicalDeliveryOfficeName -eq "Headquarters") and (user.accountEnabled -eq True)```  
-(Substitute the department name you want to match)  
+(Substitute the office name you want to match)  
   
 **Dynamic Query based on the Title of users:**  
 ```(user.title -eq "Designer") and (user.accountEnabled - eq True)```  
-(Substitute the department name you want to match)  
+(Substitute the title you want to match)  
   
   
 I like to include the account status in dynamic queries. That way, when people leave the organization and their account gets disabled, they will automatically fall out of the scope.  
+  
   
 If you have your query, you can click the *Edit* button on the top right of the **Rule syntax** field and paste it directly there. No need to enter the propertied line by line. You can click the *Validate Rules* tab if you want to check your work.  
   
