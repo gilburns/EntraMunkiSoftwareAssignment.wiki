@@ -10,8 +10,12 @@ To utilize the departments munki-condition, you will want to create Entra ID gro
 <img src= "Images/New%20Departemnt%20Group.png" alt="New Departemnt Group" width="70%">  
     
 
-For the query, enter something like this:
+For the query, enter something like this:  
 ```(user.department -eq "Marketing") and (user.accountEnabled - eq True)```  
 (Substitute the department name you want to match)  
-
+  
+I like to include the account status in dynamic queries. That way, when people leave the organization and their account gets disabled, they will automatically fall out of the scope.  
+  
+If you have your query, you can click the *Edit* button on the top right of the **Rule syntax** field and paste it directly there.
+  
 <img src= "Images/New%20Departemnt%20Group%20Query.png" alt="New Departemnt Group" width="70%">  
