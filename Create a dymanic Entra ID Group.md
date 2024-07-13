@@ -36,7 +36,7 @@ If you have your query, you can click the *Edit* button on the top right of the 
 <img src= "Images/New%20Departemnt%20Group%20Query.png" alt="New Departemnt Group" width="70%">    
 
 Once satisfied with the rule, click the *Save* button to return to the previous rule creation screen. Then click the *Create* button for the new group to be active.  
-<img src= "Images/Create%20Button.png" alt="New Departemnt Group" width="75">  
+<img src= "Images/Create%20Button.png" alt="New Departemnt Group" width="150">  
     
 As with all things Entra ID, it might take a minute or two to process the new dynamic group and populate the membership based on your rules.  
     
