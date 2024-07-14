@@ -17,5 +17,5 @@ There are Munki Conditions for the following items managed by membership of Entr
 - User Office Location  
     
 
-See the [Getting Started](Getting Started) page for more specifics about how to implement.  
+See the [Getting Started](Getting%20Started.md) page for more specifics about how to implement.  
 
