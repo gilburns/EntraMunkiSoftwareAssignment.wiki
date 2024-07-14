@@ -15,10 +15,10 @@ This allows you to use a single Munki manifest and have munki calculate the appl
 
 ---  
 There are Munki Conditions for the following items managed by membership of Entra ID groups:
-- Software Title Assignment  
-- User Country Location  
-- User Job Title  
-- User Office Location  
+- [Software Title Assignment](https://github.com/gilburns/EntraMunkiSoftwareAssignment/blob/main/Conditions/software_assignment.sh)  
+- [User Department](https://github.com/gilburns/EntraMunkiSoftwareAssignment/blob/main/Conditions/user_department.sh)  
+- [User Country Location](https://github.com/gilburns/EntraMunkiSoftwareAssignment/blob/main/Conditions/user_location_country)  
+- [User Office Location](https://github.com/gilburns/EntraMunkiSoftwareAssignment/blob/main/Conditions/user_location_office.sh)  
     
 
 See the [[Getting Started]] page for more specifics about how to implement.  
