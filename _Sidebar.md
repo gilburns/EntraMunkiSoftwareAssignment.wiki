@@ -1,6 +1,6 @@
 ### Introduction
-* [Getting Started](Home)
-* [[Overview]]
+* [Overview](Home)
+* [[Getting Started]]
 * [[Demonstration Setup Department]]
 * [[Demonstration Setup Location]]
 * [[Demonstration Setup Software]]
