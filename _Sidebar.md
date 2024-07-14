@@ -6,6 +6,6 @@
 * [[Demonstration Setup Software]]
 * [[Release Notes]]
 
-### Glossary
+### Glossary of Tasks
 * [[Create a static Entra ID Group]]
 * [[Create a dymanic Entra ID Group]]
