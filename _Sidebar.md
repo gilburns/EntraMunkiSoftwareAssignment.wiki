@@ -12,8 +12,7 @@
 * [[Distribute the Munki-Conditions to client machines]]
 
 #### Intune Tasks
-* [[Create a Preferences configuration profile for a software title]]
-* [[Create a Preferences configuration profile for a department or location]]
+* [[Create a Preference File configuration profile]]
 
 #### Entra ID Tasks
 * [[Create a static Entra ID Group]]
