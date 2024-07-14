@@ -18,3 +18,4 @@
 #### Entra ID Tasks
 * [[Create a static Entra ID Group]]
 * [[Create a dymanic Entra ID Group]]
+
