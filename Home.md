@@ -13,7 +13,7 @@ This allows you to use a single Munki manifest and have munki calculate the appl
 There are some other solutions that will dynamically create Munki manifest files based on similar attributes or group assignments. All of those solutions need extra Azure resources to work, many or which come with additional overhead and cost. Here's one:  
     
 **munki-manifest-generator:**  
-[[https://github.com/microsoftgraph/powershell-intune-samples/blob/master/Authentication/Auth_From_File.ps1]]
+[[https://github.com/almenscorner/Munki-Manifest-Generator]]
 
 There are Munki Conditions for the following items managed by membership of Entra ID groups:
 - Software Title Assignment  
