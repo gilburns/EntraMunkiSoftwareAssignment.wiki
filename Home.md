@@ -7,7 +7,8 @@ This is really a pretty straight forward process. At a high level it looks like 
     
     
 **That's really all there is to it.**  
-
+    
+    
 There are Munki Conditions for the following items:
 - Software Title Assignment  
 - User Country Location  
