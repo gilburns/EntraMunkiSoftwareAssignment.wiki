@@ -10,8 +10,8 @@ Navigate to the *Groups* section in the Entra or Intune portal. Click the *New G
 
   
       
-As with all things Entra ID, it might take a minute or two to process the new dynamic group and populate the membership based on your rules.  
-    
+Once you have added all the users to the group, click the *Create* button for the new group to be active.  
+         
 ### Microsoft documentation on Entra ID Groups:  
 - [Learn about groups and access rights in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/concept-learn-about-groups)  
     
