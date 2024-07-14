@@ -11,6 +11,7 @@ Navigate to the *Groups* section in the Entra or Intune portal. Click the *New G
   
       
 Once you have added all the users to the group, click the *Create* button for the new group to be active.  
+<img src= "Images/Create%20Button.png" alt="New Departemnt Group" width="150">  
          
 ### Microsoft documentation on Entra ID Groups:  
 - [Learn about groups and access rights in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/fundamentals/concept-learn-about-groups)  
