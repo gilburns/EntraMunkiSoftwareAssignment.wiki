@@ -24,7 +24,7 @@ There are Munki Conditions for the following items managed by membership of Entr
 See the [[Getting Started]] page for more specifics about how to implement.  
 
 ---  
-There are some other solutions that will dynamically create Munki manifest files based on similar attributes or group assignments. All of those solutions need extra Azure resources to work, many or which come with additional overhead and cost. Here's one:  
+There are some other interesting solutions that will dynamically create Munki manifest files based on similar attributes or group assignments. Those solutions need extra Azure resources to work, many or which come with additional overhead and cost. Here's one:  
     
 **munki-manifest-generator:**  
 [[https://github.com/almenscorner/Munki-Manifest-Generator]]  
