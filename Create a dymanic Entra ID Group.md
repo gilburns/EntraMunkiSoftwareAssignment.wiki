@@ -40,7 +40,7 @@ Once satisfied with the rule, click the *Save* button to return to the previous 
     
 As with all things Entra ID, it might take a minute or two to process the new dynamic group and populate the membership based on your rules.  
     
-#### Microsoft documentation on Dynamic Groups:  
+### Microsoft documentation on Dynamic Groups:  
 - [Create or update a dynamic group in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-create-rule)  
 - [Dynamic membership rules for groups in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-membership)  
 - [Validate a dynamic group membership rule in Microsoft Entra ID](https://learn.microsoft.com/en-us/entra/identity/users/groups-dynamic-rule-validation)  
