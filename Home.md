@@ -11,15 +11,9 @@ The process is really pretty straight forward. At a high level it looks like thi
 
 **That's really all there is to it.**  
 
-This allows you to use a single Munki manifest and have munki calculate the applicability of any given software title at run time.  
+This allows you to use a single Munki manifest and have munki calculate the applicability of any given software title at run time.      
 
 ---  
-There are some other solutions that will dynamically create Munki manifest files based on similar attributes or group assignments. All of those solutions need extra Azure resources to work, many or which come with additional overhead and cost. Here's one:  
-    
-**munki-manifest-generator:**  
-[[https://github.com/almenscorner/Munki-Manifest-Generator]]  
-    
-
 There are Munki Conditions for the following items managed by membership of Entra ID groups:
 - Software Title Assignment  
 - User Country Location  
@@ -29,3 +23,8 @@ There are Munki Conditions for the following items managed by membership of Entr
 
 See the [[Getting Started]] page for more specifics about how to implement.  
 
+---  
+There are some other solutions that will dynamically create Munki manifest files based on similar attributes or group assignments. All of those solutions need extra Azure resources to work, many or which come with additional overhead and cost. Here's one:  
+    
+**munki-manifest-generator:**  
+[[https://github.com/almenscorner/Munki-Manifest-Generator]]  
