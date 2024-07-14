@@ -13,7 +13,7 @@
 
 #### Intune Tasks
 * [[Create a Preference File configuration profile for a software title based scope]]
-* [[Create a Preference File configuration profile for a location based scope]]
+* [[Create a Preference File configuration profile for a user attribute based scope]]
 
 #### Entra ID Tasks
 * [[Create a static Entra ID Group]]
