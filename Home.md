@@ -13,8 +13,7 @@ The process is really pretty straight forward. At a high level it looks like thi
 
 This allows you to use a single Munki manifest and have munki calculate the applicability of any given software title at run time.  
 
----
-    
+---  
 There are some other solutions that will dynamically create Munki manifest files based on similar attributes or group assignments. All of those solutions need extra Azure resources to work, many or which come with additional overhead and cost. Here's one:  
     
 **munki-manifest-generator:**  
