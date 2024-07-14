@@ -4,14 +4,14 @@ This solution uses only Entra ID Groups and Intune MDM configuration profiles to
 
 The process is really pretty straight forward. At a high level it looks like this:  
 - In Intune, you create a MDM delivered configuration profile and scope it to a static or dynamic group
-- Intune MDM delivers preference files to **/Library/Managed Preferences**  
+- Intune MDM delivers preference files to **/Library/Managed Preferences** on the Mac  
 - Munki looks for the presence of those files or the contents of the files with a [Munki Condition](https://github.com/munki/munki/wiki/Conditional-Items)  
 - If a specific file is there, or it has a specific preference key, then a software title becomes available for installation  
     
 
 **That's really all there is to it.**  
 
-This allows you to use a single Munki manifest and have munki calculate the applicability of any given software title at run time.      
+This allows you to use a single Munki manifest for all client machines and have munki calculate the applicability of any given software title at run time.      
 
 ---  
 There are Munki Conditions for the following items managed by membership of Entra ID groups:
