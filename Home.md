@@ -1,5 +1,5 @@
 ### Entra ID Munki Software Assignment Overview  
-    
+
 This solution uses only Entra ID Groups and Intune MDM configuration profiles to scope software in Munki.  
 
 The process is really pretty straight forward. At a high level it looks like this:  
