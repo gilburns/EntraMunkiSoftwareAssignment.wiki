@@ -6,7 +6,7 @@ This is really a pretty straight forward process. At a high level it looks like 
 - If a specific file is there, or it has a specific preference key that the condition is looking for, then a software title becomes available  
     
     
-That's really all there is to it.  
+**That's really all there is to it.**  
 
 There are Munki Conditions for the following items:
 - Software Title Assignment  
