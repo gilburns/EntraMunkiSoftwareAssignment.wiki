@@ -7,15 +7,12 @@ Click the **Create** -> **New Policy** button.
 
 * For Profile type, select **Templates**, then select **Preference File** from the list. Then click the **Create** button.  
 * Name your profile using a preferred naming standard and then click **Next**.  
-* Specify the **Preference domain name**, it is important to match the exact name. Letter case matters here.  
-* Select the XML preference file you want to use and click the **Next** button.  
-* Assign the profile to your appropriate device or user group.  
-  
-  
-  
-### Intune Templates -> Preference File import example:  
+* Specify the **Preference domain name**, it is important to match the name you will look for in the Munki Condition. Letter case matters here. In the screenshot example below, the domain is ```com.companyname.software.snagit```    
+	  
 ![Import Preference File](Images/New%20Software%20Title%20configuration.png "Import Preference File")    
   
+* Select the XML preference file you want to use and click the **Next** button.  
+* Assign the profile to your appropriate device or user group.  
     
       
 The XML files are essentially just macOS plist files with the, opening and closing key tags removed.  
