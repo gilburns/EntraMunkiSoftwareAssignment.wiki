@@ -14,7 +14,7 @@ Click the **Create** -> **New Policy** button.
   
   
 ### Intune Templates -> Preference File import example:  
-![Import Preference File](https://github.com/gilburns/IntuneMac/blob/main/Configuration/Preference%20File%20Configuration.png "Import Preference File")    
+![Import Preference File](Images/New%20Software%20Title%20configuration.png "Import Preference File")    
   
     
       
