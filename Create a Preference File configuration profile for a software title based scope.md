@@ -1,5 +1,5 @@
 
-###  Create a Preference File configuration profile  
+###  Create a Preference File configuration profile for software title assignment  
 Preference File settings can be managed in Intune using the **Templates** -> **Preference File** configuration.  
 
 Click the **Create** -> **New Policy** button.  
