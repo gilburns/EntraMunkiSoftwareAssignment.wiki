@@ -1,6 +1,5 @@
 
-###  Create a Preference File configuration profile
-
+###  Create a Preference File configuration profile  
 Preference File settings can be managed in Intune using the **Templates** -> **Preference File** configuration.  
 
 Click the **Create** -> **New Policy** button.  
@@ -11,10 +10,12 @@ Click the **Create** -> **New Policy** button.
 	  
 ![Import Preference File](Images/New%20Software%20Title%20configuration.png "Import Preference File")    
   
-* Select the XML preference file you want to use and click the **Next** button.  
-* Assign the profile to your appropriate device or user group.  
+* Select the XML preference file you want to use. In the case of the software Munki Condition, it only looks for the presence of the file, not the contents. So, while it can't be an empty file, the contents make no difference. I use the same contents for all my software titles as seen below  
+* Click the **Next** button  
+* Assign the profile to your appropriate device or user group.  In the case of some software titles, it may just be a static group that you assign individual users to.
     
       
+### Working with Preference configuration in Intune  
 The XML files are essentially just macOS plist files with the, opening and closing key tags removed.  
 
 Opening keys:  
