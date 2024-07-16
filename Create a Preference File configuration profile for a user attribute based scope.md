@@ -5,6 +5,8 @@ So, you want to use department, country, or office location in a Munki Condition
   
 Unfortunately, Intune supports a very limited set of token substitutions in configuration profiles. To achieve this, you will potentially need multiple profiles with hardcoded values and then use a [dynamic group](Create%20a%20dymanic%20Entra%20ID%20Group.md) to scope the profiles to machines.  
 
+The good news is that you don't necessarily need to create a profile for EVERY possible department or location in your organization. You only need to create the ones you intend to use in your Munki Conditions for scoping the software. Obviously if you run into a situation down the road where you need to scope a department that doesn't have the matching configuration profile, you will need to create more.  
+
 **Intune supports the following token types in the configuration profile:**  
 | Token Value in profile | Example Resulting Data |
 | --- | --- |
