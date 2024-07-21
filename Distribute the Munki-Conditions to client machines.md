@@ -6,6 +6,7 @@ Once you download the script here, you will want to customize them for your comp
 3. What ever you do, the domain you use in the script, should **exactly** match the domain in the [configuration  profiles](Create%20a%20Preference%20File%20configuration%20profile%20for%20a%20user%20attribute%20based%20scope.md) you deploy.  
 4. Only change the `com.companyname` part of the script. Leave the part after as is.  
 
+**Script Example:**  
 ![Domain Name in scripts](Images/Domain%20Name%20Check.png)
   
             
