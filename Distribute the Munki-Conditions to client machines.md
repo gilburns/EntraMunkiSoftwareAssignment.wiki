@@ -11,7 +11,15 @@ Once you download the Munki Condition scripts here, you will want to customize t
 **Script Example:**  
 ![Domain Name in scripts](Images/Domain%20Name%20Check.png)
   
-            
+      
+### Distribute your newly edited condition scripts  
+
+You need to place the scripts on all client machines in this location:  
+`/usr/local/munki/conditions`  
+
+Once they are on machines, Munki will run the scripts when it does software checks to create the **ConditionalItems.plist** that it uses to check if titles are applicable for installation or removal.  
+  
+    
 ### Creating an Apple Installer package for deploying Munki conditional scripts:  
   
 This project is a few years old, but it still works great to create a pkg to distribute your condition scripts for Munki to use.  
