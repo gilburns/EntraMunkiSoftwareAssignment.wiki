@@ -3,7 +3,7 @@
 Once you download the Munki Condition scripts here, you will want to customize them for your company and environment.  
 1. The script presented here all use **com.companyname.xxxxxxxx**
 2. You can technically leave it as is, but likely you will want to edit them to match your company domain. (Optional)
-3. What ever you do, the domain you use in the script, should **exactly** match the domain in the [configuration  profiles](Create%20a%20Preference%20File%20configuration%20profile%20for%20a%20software%20title%20based%20scope.md) you deploy.  
+3. What ever you do, the domain you use in the script, should **exactly** match the domain in the [configuration  profiles]([[Create a Preference File configuration profile for a software title based scope]]) you deploy.  
 4. Only change the `com.companyname` part of the script. Leave the part after as is.  
 
 **Script Example:**  
